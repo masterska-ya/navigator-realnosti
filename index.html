@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Навигатор Реальности</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 28px 18px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg, #172b35, #354d4a, #806b55);
+  color: #fff;
+  min-height: 100vh;
+}
+main {
+  max-width: 520px;
+  margin: 30px auto;
+  text-align: center;
+}
+h1 { font-size: 30px; font-weight: 400; }
+.intro { line-height: 1.6; color: #e7e6df; }
+h2 { font-size: 19px; font-weight: 400; margin-top: 32px; }
+button {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 17px;
+  border: 1px solid #d5c6a4;
+  border-radius: 14px;
+  background: rgba(255,255,255,.10);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+#answer {
+  margin-top: 24px;
+  padding: 18px;
+  line-height: 1.6;
+  border-radius: 14px;
+  background: rgba(255,255,255,.12);
+  display: none;
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>Навигатор Реальности</h1>
+  <p class="intro">
+    Пространство для исследования себя,
+    своих состояний и возможностей.
+  </p>
+  <h2>Какое направление сейчас привлекает ваше внимание?</h2>
+
+  <button onclick="choose('Деньги и реализация')">Деньги и реализация</button>
+  <button onclick="choose('Дом и пространство')">Дом и пространство</button>
+  <button onclick="choose('Отношения')">Отношения</button>
+  <button onclick="choose('Моё состояние')">Моё состояние</button>
+
+  <div id="answer"></div>
+</main>
+<script>
+function choose(topic) {
+  const answer = document.getElementById('answer');
+  answer.style.display = 'block';
+  answer.innerHTML = '<strong>' + topic + '</strong><br><br>' +
+    'Это направление может стать отправной точкой для вашего исследования. ' +
+    'Скоро здесь появится следующий шаг.';
+}
+</script>
+</body>
+</html>
